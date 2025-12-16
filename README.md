@@ -19,18 +19,18 @@ MetaTrack is an intelligent, local file search engine that uses **Retrieval-Augm
 ## How to run 
 This application has two parts: the Server (Watcher) and the Dashboard (App). You must run them in two separate terminal windows.
 
-Step 1: Start the Server (The Brain)
+## Step 1: Start the Server (The Brain)
 This script monitors your files and powers the search engine.
 
 Open your first terminal.
 
-Run:python -m tracker.watcher
+## Run:python -m tracker.watcher
 Wait until you see Watcher started or Server starting on port 5000.
 
-Step 2: Start the Dashboard (The Interface)
+## Step 2: Start the Dashboard (The Interface)
 Open a new terminal window (and activate your venv again).
 
-Run:python app.py
+## Run:python app.py
 
 The GUI window will appear. You can now configure folders in the "Settings" tab and start searching!
 ---
