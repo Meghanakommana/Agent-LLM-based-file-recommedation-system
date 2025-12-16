@@ -31,6 +31,7 @@ Step 2: Start the Dashboard (The Interface)
 Open a new terminal window (and activate your venv again).
 
 Run:python app.py
+
 The GUI window will appear. You can now configure folders in the "Settings" tab and start searching!
 ---
 🛠️ Project Structure
@@ -42,5 +43,4 @@ The GUI window will appear. You can now configure folders in the "Settings" tab 
 
 -> tracker/vectorstore.py - Custom local vector database.
 
-db/ - Stores the SQLite metadata and vector embeddings.
----
+-> db/ - Stores the SQLite metadata and vector embeddings.
